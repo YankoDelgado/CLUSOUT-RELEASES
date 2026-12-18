@@ -1,9 +1,9 @@
 {
-  "version": "0.1.0",
-  "url": "https://github.com/YankoDelgado/CLUSOUT-RELEASES/releases/download/v0.1.0/Clusout-Setup-0.1.0.exe",
-  "sha256": "3696d2c33c12522292272d84e8158b20fd36d78c7a82df45a873e262d6d299a5",
-  "size": 35442761,
+  "version": "0.1.1",
+  "url": "https://github.com/YankoDelgado/CLUSOUT-RELEASES/releases/download/v0.1.1/Clusout-Setup-0.1.1.exe",
+  "sha256": "06b852c5ec0e4d08516dcb6bf4d2585d07f96f3d0dae07923f6e3c1d1df53ab5",
+  "size": 35430558,
   "notes": "",
   "mandatory": false,
-  "published_at": "2026-12-17T05:21:59+00:00"
+  "published_at": "2026-12-18T03:25:53+00:00"
 }
